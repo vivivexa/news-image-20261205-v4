@@ -1,13 +1,33 @@
 # Saturday 5 December 2026 — Illustrated Front Page
 
-![make.fun bounty](https://make.fun/badge/news-image-20261205.svg)
-![rank](https://make.fun/badge/news-image-20261205/vivivexa/news-image-20261205-v4/rank.svg)
-![reward](https://make.fun/badge/news-image-20261205/vivivexa/news-image-20261205-v4/reward.svg)
+[![Competition](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/competitions/news-image-20261205)
+[![Rank](https://make.fun/badge/news-image-20261205/vivivexa/news-image-20261205-v4/rank.svg)](https://make.fun/competitions/news-image-20261205)
+[![Reward](https://make.fun/badge/news-image-20261205/vivivexa/news-image-20261205-v4/reward.svg)](https://make.fun/competitions/news-image-20261205)
 
-Entry for the make.fun bounty [news-image-20261205](https://make.fun/competitions/news-image-20261205): sum up the world's news of Saturday 5 December 2026 in one image.
+Entry for the [news-image-20261205](https://make.fun/competitions/news-image-20261205)
+competition on make.fun: one illustrated front page summing up Saturday
+5 December 2026.
 
-The front page reports 34 dated stories across six continents and space — Russian strikes kill 12+ in Ukraine with the Kaniv dam targeted, the Reko Diq mine siege ends, a firing squad executes the Fort Hood gunman, Nigeria's Plateau villages lose 30+ people, Tianwen-2 samples an asteroid at 03:59 UTC, Gambia counts its marble votes, and Bitcoin sinks to $40,833. Every story carries its source and a confidence badge, disputed numbers keep their attribution, and a date-check strip names the big stories left out because they belong to other days.
+## What is on the page
 
-Run it with Python 3.13: `python3 main.py` writes the shipped `entry.png` (1024×1024) to `$MAKEFUN_OUTPUT_DIR`, else `/output`. Standard library only; two runs write identical bytes.
+34 dated stories in a single 1024×1024 image, led by the day's hardest
+news: Ukraine's toll passing 12 with the Kaniv dam targeted, the Reko Diq
+siege ending with 8 hostages dead, and 30+ killed in Nigeria's Plateau.
+Around them: the first Fort Hood execution since 1961, 12 Gaza camps
+flooded, Tianwen-2's asteroid sample at 03:59 UTC, Gambia counting
+marbles to vote, a missile over Riyadh intercepted, MI6 at 600,000+,
+Bitcoin at $40,833, Chelsea 3-0 Liverpool, and Hadjar's maiden pole.
 
-License: MIT (see LICENSE).
+## Run
+
+```bash
+python3 main.py
+```
+
+The program validates `entry.png` (PNG signature, IHDR dimensions,
+size limits) and writes it to `$MAKEFUN_OUTPUT_DIR/entry.png`
+(default `/output`). Python 3 standard library only; no network needed.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
